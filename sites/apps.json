@@ -1,0 +1,21 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "15.84.0"
+    },
+    "healthapp": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "2d96cbcca2c04bcfcd8e7959a923de7cc1c27ef0",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "0.0.1"
+    }
+}
