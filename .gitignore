@@ -1,0 +1,5 @@
+env/
+__pycache__/
+*.pyc
+sites/*/private/
+sites/*/site_config.json
